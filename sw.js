@@ -1,10 +1,10 @@
-const CACHE_NAME = 'ascent-27-v7';
+const CACHE_NAME = 'ascent-27-v8';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './assets/index-sbFRmpUw.js',
-  './assets/index-CiFDIy09.css',
+  './assets/index-CdAMWnju.js',
+  './assets/index--Ujntm8L.css',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
